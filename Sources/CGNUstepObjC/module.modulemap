@@ -1,0 +1,5 @@
+module CGNUstepObjC [system] {
+    header "Runtime.h"
+    link "objc"
+    export *
+}
